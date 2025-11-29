@@ -165,5 +165,3 @@ DHCP:
 - Add more servers (web, FTP, mail) in the Server VLAN.
 
 ---
-
-1. Clone or download the repository:
